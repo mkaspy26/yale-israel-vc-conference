@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="32" fill="#14284a"/>
+  <circle cx="32" cy="32" r="28.5" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  <text x="32" y="38.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" letter-spacing="-0.4" fill="#ffffff">YIVC</text>
+</svg>
