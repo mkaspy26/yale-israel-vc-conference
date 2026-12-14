@@ -416,7 +416,7 @@ h1, h2, h3, p, ol, figure { margin: 0; }
 .faculty-link { display: block; text-decoration: none; color: inherit; }
 
 /* ---------- v2: speakers row of five, keynotes stand out ---------- */
-.people-speakers { grid-template-columns: repeat(5, 1fr); gap: 40px 22px; }
+.people-speakers { grid-template-columns: repeat(4, 1fr); gap: 40px 22px; }
 .firm-logo-lg[data-firm="General Catalyst"] { height: 22px; }
 .speaker-foot .firm-logo[data-firm="General Catalyst"] img { height: 15px; }
 .slot-keynote { background: rgba(255,255,255,0.06); border-left: 3px solid #c7d0dc; padding-top: 18px; padding-bottom: 18px; }
