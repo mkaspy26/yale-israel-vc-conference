@@ -416,7 +416,7 @@ h1, h2, h3, p, ol, figure { margin: 0; }
 .faculty-link { display: block; text-decoration: none; color: inherit; }
 
 /* ---------- v2: speakers row of five, keynotes stand out ---------- */
-.people-speakers { grid-template-columns: repeat(5, 1fr); gap: 40px 22px; }
+.people-speakers { grid-template-columns: repeat(6, 1fr); gap: 40px 20px; }
 .firm-logo-lg[data-firm="General Catalyst"] { height: 22px; }
 .speaker-foot .firm-logo[data-firm="General Catalyst"] img { height: 15px; }
 .slot-keynote { background: rgba(255,255,255,0.06); border-left: 3px solid #c7d0dc; padding-top: 18px; padding-bottom: 18px; }
@@ -432,11 +432,11 @@ h1, h2, h3, p, ol, figure { margin: 0; }
 @media (max-width: 640px) { .people-speakers { grid-template-columns: repeat(2, 1fr); } .slot { grid-template-columns: 1fr; } .keynote-who img { width: 52px; height: 52px; } .slot-keynote .slot-title { font-size: 22px !important; } }
 
 /* v2 logo row: five marks on one line */
-.firm-group .firm-band-logos { gap: 30px; }
+.firm-group .firm-band-logos { gap: 20px; }
 .firm-logo-lg { height: 40px; }
 .firm-logo-lg[data-firm="Sequoia Capital"] { height: 21px; }
 .firm-logo-lg[data-firm="General Catalyst"] { height: 19px; }
-.partner-wordmark .firm-name { font-size: 22px; }
+.partner-wordmark .firm-name { font-size: 20px; }
 .speaker-foot .firm-logo[data-firm="Sequoia Capital"] img { height: 14px; }
 .speaker-foot .firm-logo[data-firm="Andreessen Horowitz"] img { height: 24px; }
 
@@ -444,3 +444,6 @@ h1, h2, h3, p, ol, figure { margin: 0; }
 .slot-options { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; }
 .slot-options li { position: relative; padding-left: 16px; font-size: 14.5px; color: rgba(255,255,255,0.82); }
 .slot-options li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 1px; background: #c7d0dc; }
+.firm-logo-lg[data-firm="Maniv"] { height: 16px; }
+.speaker-foot .firm-logo[data-firm="Maniv"] img { height: 12px; }
+.speaker-foot .firm-logo[data-firm="Greenfield Partners"] img { height: 20px; }
