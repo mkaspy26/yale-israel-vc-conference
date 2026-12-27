@@ -447,3 +447,8 @@ h1, h2, h3, p, ol, figure { margin: 0; }
 .firm-logo-lg[data-firm="Maniv"] { height: 16px; }
 .speaker-foot .firm-logo[data-firm="Maniv"] img { height: 12px; }
 .speaker-foot .firm-logo[data-firm="Greenfield Partners"] img { height: 20px; }
+
+/* touch screens can't hover: show speaker photos in full color */
+@media (hover: none) {
+  .speaker-card .portrait img, .chip img { filter: none; }
+}
